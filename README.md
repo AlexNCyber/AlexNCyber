@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · alexncyber</sub></p>
 <h1>Alex</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Aspiring Machine Learning Engineer</h2>
 <p>Bachelor of Information Technology (Big Data &amp; Analytics) student who builds end-to-end Python data pipelines: cleaning raw open data, converting it to partitioned Parquet, and loading it into BigQuery with explicit schemas and idempotent re-runs. Coursework in machine learning, applied data mining and big data systems, plus a cyber security background in secure programming, networking and Linux. Six years of accuracy-critical, customer-facing work in healthcare retail. Seeking an internship or graduate role in machine learning or data engineering.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Sydney, NSW</sub></p>
