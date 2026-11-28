@@ -114,18 +114,23 @@
 
 <p align="center"><sub>Alex · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=alexncyber">GitSkins</a></sub></p>
 
-## Experience
-
-<table>
-<tr><td width="34%" valign="top"><b>Complete Care Pharmacy — Pharmacy Assistant</b><br /><sub>Nov 2018 – Jul 2025</sub></td><td width="66%" valign="top"><ul><li>Prepared Dose Administration Aids alongside pharmacists under strict accuracy and confidentiality standards, building a habit of checking data before it moves downstream.</li><li>Reconciled cash, balanced registers and completed daily banking with consistent accuracy; kept inventory records accurate and stock organised.</li><li>Served a broad customer base in a fast-paced healthcare setting and coordinated with pharmacists and colleagues during high-volume periods.</li></ul></td></tr>
-</table>
-
 <b>Education</b>
 
 - Bachelor of Information Technology (Big Data &amp; Analytics) — International College of Management Sydney (ICMS) (2026 – Present)
-- Bachelor of Cyber Security — Macquarie University (2021 – 2025 (studies formally d)
+- Bachelor of Cyber Security — Macquarie University (2021 – 2025)
 - Higher School Certificate (HSC) — St Augustine's College (Graduated 2020)
 
 <b>Projects</b>
 
 - <b>Password Vault</b> — Built a desktop password manager using AES-128 (Fernet) encryption, a master-password-derived key (PBKDF2-SHA256) and a 5-attempt lockout, so credentials are never stored in plain text.
+- <b>Python Web Scraper</b> — Crawls quotes.toscrape.com and exports quotes, authors, and tags to CSV. A clean example of the fetch → parse → extract → save workflow, with rate-limiting and error handling.
+- <b>Personal Finance Tracker</b> — A desktop finance app with a dashboard, transaction tracking, recurring subscription management, and savings goals with progress bars — stored locally in SQLite.
+- <b>ETL Pipeline</b> — A CSV → Parquet → BigQuery pipeline built around a real ~54k-row open dataset, converted to partitioned Parquet and loaded with an explicit schema and idempotent re-runs.
+- <b>Firewall</b> — A personal project to develop and test a firewall in Python, layered on top of iptables/nftables rules for real traffic filtering
+- <b>Movie Recommender</b> — A personal project to develop and test a hybrid movie recommender in Python, combining collaborative and content-based filtering.
+- <b>Sydney Transport Analysis</b> — An analysis of Sydney's public transport patronage data, examining trends and patterns over time.
+- <b>Order Book Imbalance Predictor</b> — A machine learning model to predict order book imbalances in financial markets.
+
+
+
+
