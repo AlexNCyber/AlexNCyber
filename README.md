@@ -23,7 +23,7 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top"><h3>Role fit</h3><p>Machine Learning Engineer · ETL Pipeline · Python Web Scraper · Personal Finance Tracker</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>9 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>13 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>46 contributions · 16 active days</p></td>
 </tr>
 </table>
